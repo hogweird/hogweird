@@ -2,7 +2,7 @@ Mostly Rust and TypeScript, usually graphics or something that runs in a browser
 
 Two I've actually put time into:
 
-[vector-raster-wasm](https://github.com/hogweird/vector-raster-wasm) — a little 2D renderer I
+[vector-raster-wasm](https://github.com/hogweird/vector-raster-wasm) - a little 2D renderer I
 wrote to understand how anti-aliasing and strokes really work, compiled to wasm so I could race it
 against Canvas2D. This one I'm happy with.
 
