@@ -1,6 +1,6 @@
 ### hey 👋
 
-I build small tools, mostly in **Rust**, **WebAssembly** and **TypeScript**. Graphics,
+I build some tools, mostly in **Rust**, **WebAssembly** and **TypeScript**. Graphics,
 browser runtimes, a bit of systems work. I like projects that do one thing and have an
 obvious way to check they work.
 
